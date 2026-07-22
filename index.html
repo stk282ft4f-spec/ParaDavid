@@ -1,0 +1,14 @@
+<!doctype html><html><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'>
+<style>
+body{margin:0;font-family:Arial;background:#f7fbff;display:flex;justify-content:center;align-items:center;height:100vh;overflow:hidden}
+.card{text-align:center}h1{color:#2563eb}button{padding:14px 28px;border:none;border-radius:30px;background:#2563eb;color:#fff;font-size:20px}
+#foto{display:none;max-width:90vw;max-height:70vh;border-radius:16px;margin-top:20px}
+.heart{position:fixed;font-size:22px;animation:fly 2s linear forwards}
+@keyframes fly{from{transform:translateY(0);opacity:1}to{transform:translateY(-220px);opacity:0}}
+</style></head><body><div class='card'><h1>Para David 💙</h1><button onclick='abrir()'>Abrir</button><br><img id='foto' src='foto.jpg'></div>
+<script>
+function abrir(){document.getElementById('foto').style.display='block';
+for(let i=0;i<20;i++){let h=document.createElement('div');h.className='heart';h.textContent='💙';
+h.style.left=(20+Math.random()*60)+'vw';h.style.bottom='10px';h.style.animationDelay=(Math.random()*0.5)+'s';
+document.body.appendChild(h);setTimeout(()=>h.remove(),2200);}}
+</script></body></html>
